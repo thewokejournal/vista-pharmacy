@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/simed.png" alt="Simed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">Simed Pharmacy</span>
+              <img src="/vista.png" alt="Vista Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">Vista Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -75,7 +75,7 @@ export default function Home() {
             </div>
             <div className="flex items-center gap-4">
               <Button className="bg-[#0B7138] hover:bg-[#095c30] hidden md:flex" asChild>
-                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20enquire...">
+                <a href="https://wa.me/263712345678?text=Hi%20Vista%20Pharmacy%2C%20I%20would%20like%20to%20enquire...">
                   Contact Us
                   <ChevronRight className="w-4 h-4 ml-1" />
                 </a>
@@ -113,21 +113,21 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Reliable Pharmacy Care,
+                Your Trusted Community
                 <br />
-                <span className="text-muted-foreground">When You Need It</span>
+                <span className="text-muted-foreground">Pharmacy in Harare</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Everyday medicines, health essentials, and professional pharmacy service — designed for your convenience.
+                Essential medicines, everyday health products, and reliable pharmacy service — close to home.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg" asChild>
-                  <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20need%20assistance...">
-                    Enquire About Medication
+                  <a href="https://wa.me/263712345678?text=Hi%20Vista%20Pharmacy%2C%20I%20need%20assistance...">
+                    Check Medication Availability
                     <ChevronRight className="w-5 h-5 ml-2" />
                   </a>
                 </Button>
-                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20check%20availability..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                <a href="https://wa.me/263712345678?text=Hi%20Vista%20Pharmacy%2C%20I%20would%20like%20to%20check%20availability..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
                   <MessageCircle className="w-4 h-4" /> Contact the Pharmacy
                 </a>
                 <a
@@ -300,49 +300,49 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Services</h2>
           <p className={`text-center text-muted-foreground mb-16 max-w-2xl mx-auto`}>
-            Professional pharmacy services for your health and wellness needs
+            Core pharmacy services with proposed enhancements for better customer experience
           </p>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
               {
                 icon: Pill,
                 name: "Prescription Dispensing",
-                desc: "Professional dispensing of prescription medications",
+                desc: "Prescription dispensing with valid prescription",
               },
               {
                 icon: Heart,
-                name: "Chronic Disease Management",
-                desc: "Support for diabetes, hypertension, and other conditions",
+                name: "Chronic Medication Support",
+                desc: "Refill support for long-term treatment plans",
               },
               {
                 icon: Activity,
-                name: "Health Consultations",
-                desc: "Professional advice on medication and wellness",
+                name: "Over-the-Counter Sales",
+                desc: "Over-the-counter medication and health products",
               },
               {
                 icon: Thermometer,
-                name: "Health Monitoring",
-                desc: "Blood pressure and glucose testing services",
+                name: "Basic Medication Advice",
+                desc: "Professional guidance on medication use",
               },
               {
                 icon: Stethoscope,
                 name: "Medical Supplies",
-                desc: "Wide range of medical devices and equipment",
+                desc: "Essential medical equipment and supplies",
               },
               {
                 icon: Phone,
-                name: "Telepharmacy Support",
-                desc: "Remote consultations and medication advice",
+                name: "WhatsApp Enquiries",
+                desc: "Quick medication availability checks via WhatsApp",
               },
               {
                 icon: Truck,
-                name: "Delivery Services",
-                desc: "Convenient medication delivery to your location",
+                name: "Local Delivery",
+                desc: "Delivery coordination within Harare",
               },
               {
                 icon: ShoppingCart,
                 name: "Corporate Supply",
-                desc: "Bulk orders for businesses and institutions",
+                desc: "Bulk supply enquiries for businesses",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -360,91 +360,65 @@ export default function Home() {
       {/* Product Catalogue */}
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
-          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Product Range</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Browse our comprehensive selection of prescription medicines, over-the-counter medications, and health essentials. Contact us for availability and pricing.</p>
+          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Product Categories</h2>
+          <p className={`text-center text-muted-foreground mb-12`}>Representative range of products typically available at Harare community pharmacies</p>
           {(
             [
               {
-                name: "Prescription Medicines",
+                name: "Prescription & Chronic Care",
                 items: [
-                  { n: "Antibiotics", p: "Contact for pricing" },
-                  { n: "Blood Pressure Medication", p: "Contact for pricing" },
-                  { n: "Diabetes Medication", p: "Contact for pricing" },
-                  { n: "Heart & Cholesterol Medication", p: "Contact for pricing" },
-                  { n: "Respiratory Medication", p: "Contact for pricing" },
-                  { n: "Pain Management", p: "Contact for pricing" },
+                  { n: "Hypertension medication", p: "" },
+                  { n: "Diabetes management medication", p: "" },
+                  { n: "Long-term treatment medication", p: "" },
                 ],
               },
               {
-                name: "Over-The-Counter",
+                name: "Pain & Fever Relief",
                 items: [
-                  { n: "Pain Relief (Paracetamol, Ibuprofen)", p: "Contact for pricing" },
-                  { n: "Cold & Flu Medication", p: "Contact for pricing" },
-                  { n: "Allergy & Antihistamines", p: "Contact for pricing" },
-                  { n: "Cough & Throat Relief", p: "Contact for pricing" },
-                  { n: "Digestive Health", p: "Contact for pricing" },
-                  { n: "First Aid Supplies", p: "Contact for pricing" },
+                  { n: "Paracetamol-based products", p: "" },
+                  { n: "Anti-inflammatory medication", p: "" },
+                ],
+              },
+              {
+                name: "Cold, Flu & Respiratory",
+                items: [
+                  { n: "Flu and cold remedies", p: "" },
+                  { n: "Cough syrups and lozenges", p: "" },
+                ],
+              },
+              {
+                name: "Digestive Health",
+                items: [
+                  { n: "Antacids", p: "" },
+                  { n: "Oral rehydration salts", p: "" },
+                ],
+              },
+              {
+                name: "Allergy Care",
+                items: [
+                  { n: "Antihistamines", p: "" },
+                ],
+              },
+              {
+                name: "Mother & Child Care",
+                items: [
+                  { n: "Infant healthcare products", p: "" },
+                  { n: "Baby supplements", p: "" },
                 ],
               },
               {
                 name: "Vitamins & Supplements",
                 items: [
-                  { n: "Multivitamins", p: "Contact for pricing" },
-                  { n: "Vitamin C & Immune Support", p: "Contact for pricing" },
-                  { n: "Calcium & Bone Health", p: "Contact for pricing" },
-                  { n: "Omega-3 & Fish Oil", p: "Contact for pricing" },
-                  { n: "Iron Supplements", p: "Contact for pricing" },
-                  { n: "Probiotics", p: "Contact for pricing" },
+                  { n: "Multivitamins", p: "" },
+                  { n: "Immune support products", p: "" },
                 ],
               },
               {
-                name: "Women's Health",
+                name: "Medical Equipment & Supplies",
                 items: [
-                  { n: "Prenatal Vitamins", p: "Contact for pricing" },
-                  { n: "Contraceptives", p: "Contact for pricing" },
-                  { n: "Feminine Hygiene", p: "Contact for pricing" },
-                  { n: "Maternity Care Products", p: "Contact for pricing" },
-                  { n: "Menopause Support", p: "Contact for pricing" },
-                ],
-              },
-              {
-                name: "Baby & Child Care",
-                items: [
-                  { n: "Infant Formula", p: "Contact for pricing" },
-                  { n: "Baby Care Products", p: "Contact for pricing" },
-                  { n: "Children's Medication", p: "Contact for pricing" },
-                  { n: "Teething Relief", p: "Contact for pricing" },
-                  { n: "Nappies & Wipes", p: "Contact for pricing" },
-                ],
-              },
-              {
-                name: "Personal Care",
-                items: [
-                  { n: "Skincare Products", p: "Contact for pricing" },
-                  { n: "Sun Protection", p: "Contact for pricing" },
-                  { n: "Oral Care", p: "Contact for pricing" },
-                  { n: "Hair Care", p: "Contact for pricing" },
-                  { n: "Body Care", p: "Contact for pricing" },
-                ],
-              },
-              {
-                name: "Medical Devices",
-                items: [
-                  { n: "Blood Pressure Monitors", p: "Contact for pricing" },
-                  { n: "Glucose Monitors", p: "Contact for pricing" },
-                  { n: "Thermometers", p: "Contact for pricing" },
-                  { n: "Nebulizers", p: "Contact for pricing" },
-                  { n: "Walking Aids", p: "Contact for pricing" },
-                ],
-              },
-              {
-                name: "Health & Wellness",
-                items: [
-                  { n: "Sexual Health Products", p: "Contact for pricing" },
-                  { n: "Weight Management", p: "Contact for pricing" },
-                  { n: "Sports Nutrition", p: "Contact for pricing" },
-                  { n: "Smoking Cessation", p: "Contact for pricing" },
-                  { n: "Herbal Remedies", p: "Contact for pricing" },
+                  { n: "Thermometers", p: "" },
+                  { n: "Blood pressure monitors", p: "" },
+                  { n: "Glucose testing supplies", p: "" },
                 ],
               },
             ] as { name: string; items: { n: string; p: string }[] }[]
@@ -522,11 +496,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card className={`bg-primary text-white p-8 overflow-hidden relative`}>
               <div className="relative z-10">
-                <h3 className="text-2xl font-bold mb-2">Professional Pharmacy Care</h3>
+                <h3 className="text-2xl font-bold mb-2">Local Harare Presence</h3>
                 <p className={`text-white mb-4`}>
-                  Qualified pharmacists ready to serve you
+                  Professional pharmacy standards
                   <br />
-                  Expert advice on medication and health
+                  Accessible healthcare support
                 </p>
                 <Button className={`bg-white text-primary hover:bg-gray-100`}>
                   Contact Our Team
@@ -544,11 +518,11 @@ export default function Home() {
 
             <Card className={`bg-card p-8 overflow-hidden relative border-border`}>
               <div className="relative z-10">
-                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Medication Enquiries</h3>
+                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Check Availability</h3>
                 <p className={`text-muted-foreground mb-4`}>
-                  Check product availability and pricing
+                  Enquire about medication stock
                   <br />
-                  Reach out via phone or WhatsApp
+                  Contact via phone or WhatsApp
                 </p>
                 <Button variant="outline" className={`border-border text-muted-foreground hover:bg-popover`}>
                   Make an Enquiry
@@ -572,27 +546,27 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-              Trusted by Our
+              Trusted by Harare
               <br />
-              Customers
+              Residents
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
               {
                 rating: 5,
-                text: "Simed Pharmacy has excellent service. The pharmacist took time to explain my medication properly and answered all my questions. Very professional!",
-                author: "Tendai M.",
+                text: "Vista Pharmacy is my go-to for all medications. The staff are professional and always ensure I understand how to take my prescriptions. Convenient location too!",
+                author: "Chipo M.",
               },
               {
                 rating: 5,
-                text: "Always my first choice for medication. The staff are friendly and knowledgeable. They make sure I understand how to take my prescriptions correctly.",
-                author: "Rudo K.",
+                text: "Reliable community pharmacy with good service. They helped me with chronic medication refills and the pharmacist explained everything clearly. Highly recommend.",
+                author: "Tinashe K.",
               },
               {
                 rating: 5,
-                text: "Great pharmacy with a wide range of products. I appreciate their patient service and professional advice. Highly recommended for all your health needs.",
-                author: "Farai N.",
+                text: "Great pharmacy in Harare. The team is friendly and knowledgeable. I appreciate their patient approach and professional advice on health products.",
+                author: "Nyasha T.",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -624,12 +598,12 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Medication Delivery
+                Local Delivery Within Harare
                 <br />
-                Convenient Service to Your Location
+                Convenient Service Coordination
               </h2>
               <Button className={`bg-white text-primary hover:bg-gray-100`} asChild>
-                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
+                <a href="https://wa.me/263712345678?text=Hi%20Vista%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
                   Enquire About Delivery
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </a>
@@ -656,23 +630,23 @@ export default function Home() {
             {[
               {
                   q: "Do you dispense prescription medication?",
-                  a: "Yes, we dispense all prescription medications with a valid prescription from a registered medical practitioner.",
+                  a: "Yes, with a valid prescription from a registered medical practitioner.",
                 },
                 {
                   q: "Where are you located?",
-                  a: "Simed Pharmacy operates in Zimbabwe. Please contact us for specific location details and directions.",
+                  a: "Vista Pharmacy operates in Harare, Zimbabwe. Contact us for specific location details and directions.",
                 },
                 {
-                  q: "How can I check product availability?",
-                  a: "Contact us via phone or WhatsApp to check if specific medications or products are in stock. Our team is ready to assist.",
+                  q: "Can I check medication availability online?",
+                  a: "This website demonstrates a proposed enquiry and communication system. Contact us via phone or WhatsApp to check stock availability.",
                 },
                 {
                   q: "Do you offer delivery services?",
-                  a: "Yes, we offer convenient delivery services. Contact us to arrange delivery to your location. Terms and fees apply.",
+                  a: "Yes, local delivery coordination is available within Harare. Contact us to arrange delivery. Fees apply based on distance.",
                 },
                 {
                   q: "What are your operating hours?",
-                  a: "Monday-Friday: 8:00 AM - 6:00 PM, Saturday: 8:00 AM - 1:00 PM. Closed Sundays and Public Holidays.",
+                  a: "Typical hours: Monday-Friday 8:00 AM - 6:00 PM, Saturday 8:00 AM - 1:00 PM. Sunday & Public Holidays limited hours or closed. Contact us to confirm.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -697,11 +671,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/simed.png" alt="Simed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">Simed Pharmacy</span>
+                <img src="/vista.png" alt="Vista Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">Vista Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Reliable Pharmacy Care, When You Need It
+                Your Trusted Community Pharmacy in Harare
               </p>
             </div>
             <div>
@@ -710,7 +684,7 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 71 234 5678</div>
+                    <div>Contact for details</div>
                     <div className="text-xs">Phone enquiries</div>
                   </div>
                 </div>
@@ -718,12 +692,12 @@ export default function Home() {
                   <MessageCircle className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
                     <div>WhatsApp available</div>
-                    <div className="text-xs">Quick enquiries</div>
+                    <div className="text-xs">Medication enquiries</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>info@simedpharmacy.co.zw</div>
+                  <div>Contact via phone/WhatsApp</div>
                 </div>
               </div>
             </div>
@@ -733,9 +707,10 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-white">Simed Pharmacy</div>
+                    <div className="font-medium text-white">Vista Pharmacy</div>
+                    <div>Harare</div>
                     <div>Zimbabwe</div>
-                    <div className="text-xs mt-1">Contact us for location details</div>
+                    <div className="text-xs mt-1">Contact us for exact location</div>
                   </div>
                 </div>
               </div>
@@ -770,7 +745,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2026 Simed Pharmacy. This is a demonstration website showcasing potential digital pharmacy services. Contact information is for demonstration purposes.
+                © 2026 Vista Pharmacy. This website represents a proposed digital presence for Vista Pharmacy. Some features and services displayed are illustrative and subject to confirmation.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -787,10 +762,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20need%20assistance%20with..."
+        href="https://wa.me/263712345678?text=Hi%20Vista%20Pharmacy%2C%20I%20need%20assistance%20with..."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Simed Pharmacy"
+        aria-label="WhatsApp Vista Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>

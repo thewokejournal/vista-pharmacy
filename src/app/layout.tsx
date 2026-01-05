@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Simed Pharmacy — Zimbabwe | Reliable Pharmacy Care, When You Need It",
+  title: "Vista Pharmacy — Harare, Zimbabwe",
   description:
-    "Simed Pharmacy is a community pharmacy operating in Zimbabwe, providing prescription dispensing, over-the-counter medication, chronic care support, and essential healthcare products with professional pharmacy service.",
+    "Your Trusted Community Pharmacy in Harare. Essential medicines, everyday health products, and reliable pharmacy service — close to home. Prescription dispensing, chronic care support, and healthcare essentials.",
   icons: {
-    icon: "/supermed.png",
+    icon: "/vista.png",
   },
 };
 
