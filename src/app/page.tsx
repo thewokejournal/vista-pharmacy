@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/supermed.png" alt="SuperMed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">SuperMed Pharmacy</span>
+              <img src="/simed.png" alt="Simed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">Simed Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -75,7 +75,7 @@ export default function Home() {
             </div>
             <div className="flex items-center gap-4">
               <Button className="bg-[#0B7138] hover:bg-[#095c30] hidden md:flex" asChild>
-                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20enquire...">
+                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20enquire...">
                   Contact Us
                   <ChevronRight className="w-4 h-4 ml-1" />
                 </a>
@@ -113,25 +113,25 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Your Trusted Community
+                Reliable Pharmacy Care,
                 <br />
-                <span className="text-muted-foreground">Pharmacy in Bulawayo</span>
+                <span className="text-muted-foreground">When You Need It</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Prescription medicines, everyday health essentials, and professional pharmacy care — all in one place. Serving the Bulawayo community.
+                Everyday medicines, health essentials, and professional pharmacy service — designed for your convenience.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg" asChild>
-                  <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20need%20assistance...">
-                    Contact the Pharmacy
+                  <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20need%20assistance...">
+                    Enquire About Medication
                     <ChevronRight className="w-5 h-5 ml-2" />
                   </a>
                 </Button>
-                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20check%20availability..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
-                  <MessageCircle className="w-4 h-4" /> Check Product Availability
+                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20check%20availability..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                  <MessageCircle className="w-4 h-4" /> Contact the Pharmacy
                 </a>
                 <a
-                  href="tel:+263789981100"
+                  href="tel:+263712345678"
                   className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}
                 >
                   <Phone className="w-4 h-4" /> Call Us
@@ -300,49 +300,49 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Services</h2>
           <p className={`text-center text-muted-foreground mb-16 max-w-2xl mx-auto`}>
-            Professional community pharmacy services for Bulawayo residents
+            Professional pharmacy services for your health and wellness needs
           </p>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
               {
                 icon: Pill,
                 name: "Prescription Dispensing",
-                desc: "Dispensing with valid prescription",
+                desc: "Professional dispensing of prescription medications",
               },
               {
                 icon: Heart,
-                name: "Chronic Medication Support",
-                desc: "Refill reminders and ongoing support",
+                name: "Chronic Disease Management",
+                desc: "Support for diabetes, hypertension, and other conditions",
               },
               {
                 icon: Activity,
-                name: "Over-the-Counter Medication",
-                desc: "Wide range of OTC health products",
+                name: "Health Consultations",
+                desc: "Professional advice on medication and wellness",
               },
               {
                 icon: Thermometer,
-                name: "Basic Health Guidance",
-                desc: "Professional advice on health products",
+                name: "Health Monitoring",
+                desc: "Blood pressure and glucose testing services",
               },
               {
                 icon: Stethoscope,
                 name: "Medical Supplies",
-                desc: "Thermometers, BP monitors, and more",
+                desc: "Wide range of medical devices and equipment",
               },
               {
                 icon: Phone,
-                name: "Product Availability Enquiries",
-                desc: "Check stock via phone or WhatsApp",
+                name: "Telepharmacy Support",
+                desc: "Remote consultations and medication advice",
               },
               {
                 icon: Truck,
-                name: "Local Delivery",
-                desc: "Same-day delivery within Bulawayo",
+                name: "Delivery Services",
+                desc: "Convenient medication delivery to your location",
               },
               {
                 icon: ShoppingCart,
-                name: "Corporate Supply Enquiries",
-                desc: "Institutional and bulk orders",
+                name: "Corporate Supply",
+                desc: "Bulk orders for businesses and institutions",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -360,72 +360,91 @@ export default function Home() {
       {/* Product Catalogue */}
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
-          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Product Categories</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Representative range of products typically available at community pharmacies</p>
+          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Product Range</h2>
+          <p className={`text-center text-muted-foreground mb-12`}>Browse our comprehensive selection of prescription medicines, over-the-counter medications, and health essentials. Contact us for availability and pricing.</p>
           {(
             [
               {
-                name: "Prescription & Chronic Medication",
+                name: "Prescription Medicines",
                 items: [
-                  { n: "Blood pressure medication", p: "" },
-                  { n: "Diabetes medication", p: "" },
-                  { n: "Cholesterol management", p: "" },
-                  { n: "Chronic disease support", p: "" },
+                  { n: "Antibiotics", p: "Contact for pricing" },
+                  { n: "Blood Pressure Medication", p: "Contact for pricing" },
+                  { n: "Diabetes Medication", p: "Contact for pricing" },
+                  { n: "Heart & Cholesterol Medication", p: "Contact for pricing" },
+                  { n: "Respiratory Medication", p: "Contact for pricing" },
+                  { n: "Pain Management", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Pain, Fever & Inflammation",
+                name: "Over-The-Counter",
                 items: [
-                  { n: "Paracetamol-based products", p: "" },
-                  { n: "Ibuprofen-based products", p: "" },
-                  { n: "Combination pain relief", p: "" },
+                  { n: "Pain Relief (Paracetamol, Ibuprofen)", p: "Contact for pricing" },
+                  { n: "Cold & Flu Medication", p: "Contact for pricing" },
+                  { n: "Allergy & Antihistamines", p: "Contact for pricing" },
+                  { n: "Cough & Throat Relief", p: "Contact for pricing" },
+                  { n: "Digestive Health", p: "Contact for pricing" },
+                  { n: "First Aid Supplies", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Cold, Flu & Respiratory",
+                name: "Vitamins & Supplements",
                 items: [
-                  { n: "Cough syrups", p: "" },
-                  { n: "Decongestants", p: "" },
-                  { n: "Flu relief medication", p: "" },
+                  { n: "Multivitamins", p: "Contact for pricing" },
+                  { n: "Vitamin C & Immune Support", p: "Contact for pricing" },
+                  { n: "Calcium & Bone Health", p: "Contact for pricing" },
+                  { n: "Omega-3 & Fish Oil", p: "Contact for pricing" },
+                  { n: "Iron Supplements", p: "Contact for pricing" },
+                  { n: "Probiotics", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Digestive Health",
+                name: "Women's Health",
                 items: [
-                  { n: "Antacids", p: "" },
-                  { n: "Anti-spasmodics", p: "" },
-                  { n: "Oral rehydration solutions", p: "" },
+                  { n: "Prenatal Vitamins", p: "Contact for pricing" },
+                  { n: "Contraceptives", p: "Contact for pricing" },
+                  { n: "Feminine Hygiene", p: "Contact for pricing" },
+                  { n: "Maternity Care Products", p: "Contact for pricing" },
+                  { n: "Menopause Support", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Allergy Care",
+                name: "Baby & Child Care",
                 items: [
-                  { n: "Antihistamines", p: "" },
-                  { n: "Nasal sprays", p: "" },
+                  { n: "Infant Formula", p: "Contact for pricing" },
+                  { n: "Baby Care Products", p: "Contact for pricing" },
+                  { n: "Children's Medication", p: "Contact for pricing" },
+                  { n: "Teething Relief", p: "Contact for pricing" },
+                  { n: "Nappies & Wipes", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Mother & Baby Care",
+                name: "Personal Care",
                 items: [
-                  { n: "Infant formula", p: "" },
-                  { n: "Baby toiletries", p: "" },
-                  { n: "Fever and pain relief for children", p: "" },
+                  { n: "Skincare Products", p: "Contact for pricing" },
+                  { n: "Sun Protection", p: "Contact for pricing" },
+                  { n: "Oral Care", p: "Contact for pricing" },
+                  { n: "Hair Care", p: "Contact for pricing" },
+                  { n: "Body Care", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Wellness & Supplements",
+                name: "Medical Devices",
                 items: [
-                  { n: "Vitamin C", p: "" },
-                  { n: "Multivitamins", p: "" },
-                  { n: "Immune support supplements", p: "" },
+                  { n: "Blood Pressure Monitors", p: "Contact for pricing" },
+                  { n: "Glucose Monitors", p: "Contact for pricing" },
+                  { n: "Thermometers", p: "Contact for pricing" },
+                  { n: "Nebulizers", p: "Contact for pricing" },
+                  { n: "Walking Aids", p: "Contact for pricing" },
                 ],
               },
               {
-                name: "Medical Supplies",
+                name: "Health & Wellness",
                 items: [
-                  { n: "Thermometers", p: "" },
-                  { n: "Blood pressure monitors", p: "" },
-                  { n: "Glucometers", p: "" },
+                  { n: "Sexual Health Products", p: "Contact for pricing" },
+                  { n: "Weight Management", p: "Contact for pricing" },
+                  { n: "Sports Nutrition", p: "Contact for pricing" },
+                  { n: "Smoking Cessation", p: "Contact for pricing" },
+                  { n: "Herbal Remedies", p: "Contact for pricing" },
                 ],
               },
             ] as { name: string; items: { n: string; p: string }[] }[]
@@ -503,11 +522,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card className={`bg-primary text-white p-8 overflow-hidden relative`}>
               <div className="relative z-10">
-                <h3 className="text-2xl font-bold mb-2">Professional Pharmacy Team</h3>
+                <h3 className="text-2xl font-bold mb-2">Professional Pharmacy Care</h3>
                 <p className={`text-white mb-4`}>
-                  Licensed pharmacists providing community-based care
+                  Qualified pharmacists ready to serve you
                   <br />
-                  Serving Bulawayo with professional standards
+                  Expert advice on medication and health
                 </p>
                 <Button className={`bg-white text-primary hover:bg-gray-100`}>
                   Contact Our Team
@@ -525,11 +544,11 @@ export default function Home() {
 
             <Card className={`bg-card p-8 overflow-hidden relative border-border`}>
               <div className="relative z-10">
-                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Product Enquiries</h3>
+                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Medication Enquiries</h3>
                 <p className={`text-muted-foreground mb-4`}>
-                  Check medication availability before visiting
+                  Check product availability and pricing
                   <br />
-                  Contact us via phone or WhatsApp
+                  Reach out via phone or WhatsApp
                 </p>
                 <Button variant="outline" className={`border-border text-muted-foreground hover:bg-popover`}>
                   Make an Enquiry
@@ -555,25 +574,25 @@ export default function Home() {
             <h2 className={`text-4xl font-bold text-foreground mb-4`}>
               Trusted by Our
               <br />
-              Community
+              Customers
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
               {
                 rating: 5,
-                text: "SuperMed Pharmacy has been serving our family for years. Professional service and always helpful with finding the right medication. Great community pharmacy!",
-                author: "M. Ndlovu",
+                text: "Simed Pharmacy has excellent service. The pharmacist took time to explain my medication properly and answered all my questions. Very professional!",
+                author: "Tendai M.",
               },
               {
                 rating: 5,
-                text: "Reliable pharmacy in Bulawayo. The staff are knowledgeable and patient when explaining medication instructions. Highly recommended!",
-                author: "T. Sibanda",
+                text: "Always my first choice for medication. The staff are friendly and knowledgeable. They make sure I understand how to take my prescriptions correctly.",
+                author: "Rudo K.",
               },
               {
                 rating: 5,
-                text: "Convenient location and good service. They help with chronic medication refills and are always professional. A trusted pharmacy in our community.",
-                author: "S. Moyo",
+                text: "Great pharmacy with a wide range of products. I appreciate their patient service and professional advice. Highly recommended for all your health needs.",
+                author: "Farai N.",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -605,12 +624,12 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Local Delivery Within Bulawayo
+                Medication Delivery
                 <br />
-                Convenient Service for Our Community
+                Convenient Service to Your Location
               </h2>
               <Button className={`bg-white text-primary hover:bg-gray-100`} asChild>
-                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
+                <a href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
                   Enquire About Delivery
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </a>
@@ -637,23 +656,23 @@ export default function Home() {
             {[
               {
                   q: "Do you dispense prescription medication?",
-                  a: "Yes, with a valid prescription from a registered medical practitioner.",
+                  a: "Yes, we dispense all prescription medications with a valid prescription from a registered medical practitioner.",
                 },
                 {
                   q: "Where are you located?",
-                  a: "SuperMed Pharmacy is based in Bulawayo, Zimbabwe. Contact us for exact location details.",
+                  a: "Simed Pharmacy operates in Zimbabwe. Please contact us for specific location details and directions.",
                 },
                 {
-                  q: "Can I enquire about product availability?",
-                  a: "Yes — contact us via phone or WhatsApp to check if specific products are in stock.",
+                  q: "How can I check product availability?",
+                  a: "Contact us via phone or WhatsApp to check if specific medications or products are in stock. Our team is ready to assist.",
                 },
                 {
                   q: "Do you offer delivery services?",
-                  a: "Yes — local delivery is available within Bulawayo. Delivery fees apply based on distance.",
+                  a: "Yes, we offer convenient delivery services. Contact us to arrange delivery to your location. Terms and fees apply.",
                 },
                 {
                   q: "What are your operating hours?",
-                  a: "Typical hours: Monday-Friday: 8:00 AM - 6:00 PM, Saturday: 8:00 AM - 1:00 PM. Closed Sundays & Public Holidays.",
+                  a: "Monday-Friday: 8:00 AM - 6:00 PM, Saturday: 8:00 AM - 1:00 PM. Closed Sundays and Public Holidays.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -678,11 +697,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/supermed.png" alt="SuperMed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">SuperMed Pharmacy</span>
+                <img src="/simed.png" alt="Simed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">Simed Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Your Trusted Community Pharmacy
+                Reliable Pharmacy Care, When You Need It
               </p>
             </div>
             <div>
@@ -691,7 +710,7 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>Contact for details</div>
+                    <div>+263 71 234 5678</div>
                     <div className="text-xs">Phone enquiries</div>
                   </div>
                 </div>
@@ -699,12 +718,12 @@ export default function Home() {
                   <MessageCircle className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
                     <div>WhatsApp available</div>
-                    <div className="text-xs">Product enquiries</div>
+                    <div className="text-xs">Quick enquiries</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>Contact via phone</div>
+                  <div>info@simedpharmacy.co.zw</div>
                 </div>
               </div>
             </div>
@@ -714,9 +733,9 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-white">SuperMed Pharmacy</div>
-                    <div>Bulawayo</div>
+                    <div className="font-medium text-white">Simed Pharmacy</div>
                     <div>Zimbabwe</div>
+                    <div className="text-xs mt-1">Contact us for location details</div>
                   </div>
                 </div>
               </div>
@@ -751,7 +770,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2026 SuperMed Pharmacy. Licensed community pharmacy. This website represents a proposed digital presence. All rights reserved.
+                © 2026 Simed Pharmacy. This is a demonstration website showcasing potential digital pharmacy services. Contact information is for demonstration purposes.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -768,10 +787,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20need%20assistance%20with..."
+        href="https://wa.me/263712345678?text=Hi%20Simed%20Pharmacy%2C%20I%20need%20assistance%20with..."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp SuperMed Pharmacy"
+        aria-label="WhatsApp Simed Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>
@@ -792,7 +811,7 @@ export default function Home() {
 
       {/* Call Voice Agent Button */}
       <a
-        href="tel:+263789981100"
+        href="tel:+263712345678"
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />

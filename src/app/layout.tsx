@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SuperMed Pharmacy — Bulawayo, Zimbabwe | Your Trusted Community Pharmacy",
+  title: "Simed Pharmacy — Zimbabwe | Reliable Pharmacy Care, When You Need It",
   description:
-    "SuperMed Pharmacy is a community pharmacy based in Bulawayo, Zimbabwe, serving local residents with prescription dispensing, over-the-counter healthcare products, chronic medication support, and professional pharmacy care.",
+    "Simed Pharmacy is a community pharmacy operating in Zimbabwe, providing prescription dispensing, over-the-counter medication, chronic care support, and essential healthcare products with professional pharmacy service.",
   icons: {
     icon: "/supermed.png",
   },
